@@ -34,7 +34,7 @@
     <a href="https://instagram.com/_anush232">
     <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" />
   </a>&nbsp;
-        <a href="https://www.anushstha.com.np/portfolio/anush232">
+        <a href="https://www.anushstha.com.np/">
     <img src="https://skillicons.dev/icons?i=ros" height="40" alt="Portfolio" />
   </a>&nbsp;
       <a href="https://leetcode.com/u/Anush980">
